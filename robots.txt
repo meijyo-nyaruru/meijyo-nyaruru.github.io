@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meijyo-nyaruru.github.io/sitemap.xml
